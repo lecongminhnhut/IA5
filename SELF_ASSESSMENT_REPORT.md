@@ -1,6 +1,6 @@
 # Self-assessment — IA#5
 
-Submitted by: 24120211 — [Full name]
+Submitted by: 24120211 — Lê Công Minh Nhựt
 
 Total I claim: 100 / 100
 
